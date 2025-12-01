@@ -69,7 +69,7 @@ spec:
           withCredentials([usernamePassword(credentialsId: 'github-token', usernameVariable: 'GIT_USERNAME', passwordVariable: 'GIT_PAT')]) {
             sh '''
               git clone --branch $GIT_BRANCH https://$GIT_USERNAME:$GIT_PAT@$GIT_REPO_URL
-              cd goit-devops-hw/Progect/charts/django-app
+              cd goit-devops-hw/lesson-8-9/charts/django-app
 
               sed -i "s/tag: .*/tag: $IMAGE_TAG/" values.yaml
 
